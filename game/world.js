@@ -15,8 +15,10 @@ function buildWorld(scene){
  geo.setAttribute('color',new THREE.Float32BufferAttribute(cols,3));geo.computeVertexNormals();
  scene.add(new THREE.Mesh(geo,new THREE.MeshLambertMaterial({vertexColors:true})));
  // ice runway ahead with lit edge markers
- const rwy=new THREE.Mesh(new THREE.PlaneGeometry(26,340),new THREE.MeshLambertMaterial({color:0x9fd4ea}));
- rwy.rotation.x=-Math.PI/2;rwy.position.set(0,-11,-430);scene.add(rwy);
+ const rwy=new THREE.Mesh(new THREE.PlaneGeometry(34,420),new THREE.MeshLambertMaterial({color:0x7fc7e8}));
+ rwy.rotation.x=-Math.PI/2;rwy.position.set(0,-10.5,-390);scene.add(rwy);
+ const sunDisc=new THREE.Mesh(new THREE.CircleGeometry(46,32),new THREE.MeshBasicMaterial({color:0xffe9b8}));
+ sunDisc.position.set(-90,120,-760);scene.add(sunDisc);
  const stripeMat=new THREE.MeshBasicMaterial({color:0xffffff});
  for(let i=0;i<12;i++){const s=new THREE.Mesh(new THREE.PlaneGeometry(2.2,16),stripeMat);s.rotation.x=-Math.PI/2;s.position.set(0,-10.6,-290-i*26);scene.add(s);}
  const lampGeo=new THREE.SphereGeometry(1.5,10,10),lampMat=new THREE.MeshBasicMaterial({color:0xffd23f});

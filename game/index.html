@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8"><title>GLASSRUNNER — dawn thermal mail over the ice gorge</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="app"><canvas id="c"></canvas>
+<div id="top"><b>GLASSRUNNER</b><span>ride the dawn thermal, or dive the ice gorge — altitude is fuel you already paid for</span></div>
+<div id="strip"><span>FLIGHT 41 OF 7,344</span><span>KESTREL PASS · FIRST LIGHT</span><span class="hot">ICE FOG IN 3:12</span><span>RINGS 2 OF 3</span><span>SCORE 21,860</span><span>THERMAL ×9</span></div>
+<div id="hdg">HDG 028°</div>
+<div id="banner"><h1>THERMAL RING AHEAD · +420 FT FREE</h1><p>climb now and land late, or dive the gorge and land hot at 112 KT</p></div>
+<div id="leftHud"><div class="big" id="spd">86<small>KT</small></div><div class="tag">RING 0.4 NM · CLIMB +433 FPM</div></div>
+<div id="rightHud"><div class="big" id="alt">4,210<small>FT</small></div><div class="tag">612 AGL · RWY 03 · 1.1 NM</div></div>
+<div id="fork"><h2>ICE FOG HITS THE PASS IN 3:12</h2>
+<button id="opt1"><b>1</b><span>RIDE THE THERMAL<small>+420 FT · 0 KG FUEL · 38S LATE · −900 CR</small></span></button>
+<button id="opt2"><b>2</b><span>DIVE THE GORGE<small>38S SAVED · HULL −18% · LANDS 112 KT HOT</small></span></button></div>
+<div id="radio"><div class="face">◉</div><p><b>MARA · KESTREL KEEPER</b><br>“Fog's eating the runway lights, Glassrunner — pick your poison!”</p></div>
+<div id="panel"></div>
+<div id="dash">
+ <div class="cell"><label>MAIL</label><b>3 / 4</b><i>▰▰▰▱</i></div>
+ <div class="cell"><label>THR</label><b id="thr">64%</b><i>▰▰▰▱</i></div>
+ <div class="gauge" data-g="KT" data-v="86"></div><div class="gauge att" data-g="ATT" data-v=""></div>
+ <div class="gauge" data-g="ALT" data-v="4210"></div><div class="gauge" data-g="VARIO" data-v="+433"></div>
+ <div class="gauge" data-g="HDG" data-v="028°"></div><div class="gauge" data-g="FUEL" data-v="17.4"></div>
+ <div class="lamps"><span class="on">THERMAL</span><span class="on">RING</span><span>STALL</span><span class="warn">ICE FOG</span><span>FLAPS</span><span>DAMAGE</span></div>
+</div>
+<div id="foot">12 VALLEYS × 9 LIGHTS × 8 AIRFRAMES × 85 SORTIES = 7,344 FLIGHTS, EACH PROVED FLYABLE · 108 REFITS · 21 PRICED CALLS · 23,904 MEDALS</div>
+<div id="keys">W/S THROTTLE · A/D BANK · ↑/↓ PITCH · F FLAPS · G GEAR · SPACE DROP MAIL · 1/2 CHOOSE · C CAMERA</div>
+</div>
+<script src="lib/three.min.js"></script>
+<script src="missions.js"></script><script src="world.js"></script><script src="plane.js"></script><script src="hud.js"></script><script src="main.js"></script>
+</body></html>

@@ -14,3 +14,28 @@
 #panel{position:absolute;inset:0;display:none}
 .card{position:absolute;right:26px;top:120px;width:430px;background:#0a1a2ef2;border:2px solid #ffd23f;border-radius:12px;color:#fff;padding:18px}.card h1{font-size:28px;color:#ffd23f}.card h2{font-size:17px;margin:12px 0 6px;color:#8fd8ff}.card p,.card li{font-size:15px;line-height:1.45}.card ul{margin-left:18px}.grade{position:absolute;top:14px;right:16px;background:#35d07f;color:#062;font-size:34px;font-weight:900;padding:4px 14px;border-radius:8px}
 table{width:100%;border-collapse:collapse;font-size:14px}td{border-bottom:1px solid #ffffff2a;padding:5px 2px}td:last-child{text-align:right;font-weight:900;color:#ffd23f}
+.pin{position:absolute;z-index:5;background:#ffd23f;color:#14263d;font-weight:900;font-size:15px;padding:4px 10px;border:2px solid #14263d;border-radius:4px;box-shadow:0 2px 6px #0008;white-space:nowrap}
+.pin.dark{background:#14263d;color:#ffd23f;border-color:#ffd23f}
+.pin.fog{background:#eaf4fb;color:#2c5a7a;border-color:#7fb2d9}
+.pin.rival{background:#1f6f8b;color:#fff;border-color:#ffd23f}
+#ringPin{left:41%;top:196px}#rwyPin{left:50%;top:402px}#fogPin{left:26px;top:262px}#rivalPin{right:356px;top:150px}
+#fork small{font-size:13.5px}
+.face{background:none;overflow:hidden;border:2px solid #ffd23f}
+/* small-row states: three genuinely different scenes, not cover repeats */
+body.shot2 #fork,body.shot2 #radio,body.shot2 #leftHud,body.shot2 #rightHud,body.shot2 .pin,
+body.shot3 #fork,body.shot3 .pin,body.shot4 #fork,body.shot4 #radio,body.shot4 .pin{display:none}
+body.shot2 .card{left:26px;right:auto;top:104px;width:520px}
+body.shot3 .card{top:104px;width:470px}
+body.shot4 .card{left:26px;right:auto;top:104px;width:480px}
+.card .huge{font-size:44px;font-weight:900;color:#ffd23f;line-height:1.05}
+.card .map{display:flex;gap:6px;margin:10px 0}.card .map span{flex:1;background:#17365a;border:1px solid #7fd4ff;border-radius:6px;padding:8px 4px;text-align:center;font-weight:900;color:#cfe8ff;font-size:13px}
+.card .map b{display:block;font-size:24px;color:#ffd23f}
+#rwyPin{left:46%;top:428px}#fogPin{left:150px;top:306px}#rivalPin{right:352px;top:126px}
+#keys{left:57%}
+body.shot2 #banner,body.shot2 #strip,body.shot2 #hdg,body.shot2 #keys,
+body.shot3 #banner,body.shot3 #strip,body.shot3 #hdg,body.shot3 #keys,body.shot3 #leftHud,body.shot3 #rightHud,
+body.shot4 #banner,body.shot4 #strip,body.shot4 #hdg,body.shot4 #keys,body.shot4 #leftHud,body.shot4 #rightHud{display:none}
+body.shot2 .card,body.shot3 .card,body.shot4 .card{top:48px;padding:14px}
+.card .huge{font-size:38px}
+#rivalPin{left:57%;right:auto;top:208px}
+#fork{width:352px}
